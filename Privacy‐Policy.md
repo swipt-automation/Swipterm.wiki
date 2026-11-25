@@ -1,0 +1,1 @@
+Swipterm does not collect or upload any information.
